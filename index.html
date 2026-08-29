@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 1: Web Architecture & Semantic HTML5</title>
+</head>
+
+<body>
+
+<header>
+    <h1>Web Architecture & Semantic HTML5</h1>
+
+    <nav>
+        <a href="#architecture">Web Architecture</a>
+        <a href="#multimedia">Multimedia</a>
+        <a href="#form-section">Form Validation</a>
+    </nav>
+</header>
+
+<main>
+
+    <section id="architecture">
+
+        <h2>1. Web Architecture Concepts</h2>
+
+        <article>
+            <h3>Client-Server Model</h3>
+            <p>
+                The client, such as a web browser, sends a request,
+                and the server returns the web page response.
+            </p>
+        </article>
+
+        <article>
+            <h3>DNS (Domain Name System)</h3>
+            <p>
+                DNS translates human-friendly domain names,
+                such as example.com, into numerical IP addresses.
+            </p>
+        </article>
+
+        <article>
+            <h3>HTTP vs HTTPS</h3>
+            <p>
+                HTTP sends data in plain text, while HTTPS encrypts
+                data securely using SSL/TLS.
+            </p>
+        </article>
+
+    </section>
+
+
+    <section id="multimedia">
+
+        <h2>2. HTML5 Multimedia</h2>
+
+        <h3>Audio Tag:</h3>
+
+        <audio controls>
+            <source
+                src="https://www.w3schools.com/html/horse.mp3"
+                type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+
+        <h3>Video Tag:</h3>
+
+        <video controls width="400">
+            <source
+                src="https://www.w3schools.com/html/mov_bbb.mp4"
+                type="video/mp4">
+            Your browser does not support the video element.
+        </video>
+
+    </section>
+
+
+    <section id="form-section">
+
+        <h2>3. HTML5 Form & Validation</h2>
+
+        <form>
+
+            <label for="fullname">
+                Full Name (Required):
+            </label>
+
+            <input
+                type="text"
+                id="fullname"
+                name="fullname"
+                required>
+
+            <br><br>
+
+            <label for="email">
+                Email Address (Native Validation):
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                required>
+
+            <br><br>
+
+            <label for="protocol">
+                Which protocol uses encryption?
+            </label>
+
+            <select
+                id="protocol"
+                name="protocol"
+                required>
+
+                <option value="">
+                    -- Select an Option --
+                </option>
+
+                <option value="http">HTTP</option>
+                <option value="https">HTTPS</option>
+
+            </select>
+
+            <br><br>
+
+            <button type="submit">
+                Submit Form
+            </button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Activity 1 & 2 - Web Architecture & Semantic HTML5</p>
+</footer>
+
+</body>
+  </html>
